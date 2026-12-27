@@ -14,6 +14,6 @@ Replace blanket free delivery with a minimum basket or a targeted city/time offe
 
 ## Risks
 
-The launch window is eight weeks, so seasonality may matter. The overall frequency lift is real in the observed randomized sample, but its weekly taper and negative unit economics argue against blanket expansion. The treatment group gives up delivery-fee revenue. Compare the next offer on profit, not only order volume.
+The launch window is eight weeks, so seasonality may matter. The overall frequency lift is real in the observed randomized sample, but its weekly taper and negative unit economics argue against blanket expansion. The treatment group gives up delivery-fee revenue. Compare the next offer on profit, not only order volume. No group was denied night delivery, so this data cannot show whether night access itself builds a habit.
 
 The following pages give the 12 answers, cleaning decisions, experiment results, queries and AI-use note.

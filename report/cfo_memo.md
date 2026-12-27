@@ -16,4 +16,4 @@ Replace blanket free delivery with a minimum basket or a targeted city/time offe
 
 The launch window is eight weeks, so seasonality may matter. The overall frequency lift is real in the observed randomized sample, but its weekly taper and negative unit economics argue against blanket expansion. The treatment group gives up delivery-fee revenue. Compare the next offer on profit, not only order volume.
 
-The [`following pages`](REPORT.md) give the 12 answers, cleaning decisions, experiment results, queries and AI-use note.
+The [`report.md`](following pages) give the 12 answers, cleaning decisions, experiment results, queries and AI-use note.

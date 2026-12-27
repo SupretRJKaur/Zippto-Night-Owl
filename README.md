@@ -6,7 +6,7 @@
 
 | Live dashboard | Report and CFO memo | 12 answers |
 |:---:|:---:|:---:|
-| [Open]([PASTE_YOUR_STREAMLIT_LINK](https://zippto-night-owl-neversleeps.streamlit.app/)) | [Read](report/report.pdf) | [View](results/answer_table.md) |
+| [Open](https://zippto-night-owl-neversleeps.streamlit.app/) | [Read](report/report.pdf) | [View](results/answer_table.md) |
 
 If the app is asleep, click "Yes, get this app back up!" and wait about a minute.
 

@@ -1,0 +1,3 @@
+Built an IST-aware cleaning and unit-economics pipeline for 340,249 raw order rows, with 12 query answers and a filterable dashboard (AI-assisted; see report).
+Since launch, night is 16.89% of delivered orders and 85.72% of night customers repeat, but each night order loses ₹21.52 after store costs (day: +₹97.17).
+Free delivery raised night orders per assigned user 14.85%, but weekly lift fell from 36.57% to about zero; next I would test a targeted offer against a holdout on incremental contribution.

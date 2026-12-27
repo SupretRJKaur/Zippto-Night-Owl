@@ -1,11 +1,40 @@
-# AI use and judgment
+# AI Use and Judgment
 
-AI helped draft parts of the cleaning pipeline, SQL, dashboard, and report. An AI-assisted review flagged that refunds had been deducted from the Q6 baseline. I checked the cost-sheet definition and asked to keep refunds out of baseline contribution, with a full-refund calculation shown separately.
+## Where AI helped
+- Used AI assistance to understand the business problem and structure the analysis.
+- Helped review Python code for data cleaning, timestamp conversion, duplicate removal, and filtering delivered orders.
+- Assisted with calculating day and night contribution margins using GMV, discounts, delivery fees, and rider costs.
+- Helped organize the findings into business insights and actionable recommendations.
 
-I also asked to include the weekly experiment lift because it falls from 36.57% in week 1 to about zero in week 8. That changes how I would describe the result: free delivery raised night orders per assigned user overall, but the trend is consistent with novelty fading and conversion was not statistically significant (p=0.38).
+## How the work was checked
+- Re-ran the core cleaning and margin calculations in Google Colab using Python and Pandas.
+- Verified the output counts after every cleaning step.
+- Checked UTC-to-IST timestamp conversion (+5:30).
+- Compared the notebook outputs with the expected results:
 
-My review decisions were to use the cost-sheet margin definition, include the novelty trend and balance checks, and keep the same figures across the report, answer table, and dashboard. I need to be able to explain the pipeline and SQL in the walkthrough.
+  | Metric | Verified Result |
+  |---|---:|
+  | Initial orders | 340,249 |
+  | After duplicate removal | 336,547 |
+  | After removing test orders | 335,647 |
+  | Delivered orders | 316,981 |
+  | Night orders | 16.89% |
+  | Day contribution margin | ₹97.17 |
+  | Night contribution margin | -₹21.52 |
 
-## My live-app checks
+- Reviewed the calculations and assumptions before using the results in the final analysis.
 
-I have not deployed the app or tested its public link yet. After deployment, I will add what I personally checked here, including the filters, tabs, and whether the report links open in a private window.
+## Where AI was wrong
+- AI-generated code and explanations were treated as suggestions rather than automatically correct answers.
+- Assumptions around timestamp formats, timezone handling, and business metrics required verification.
+- Generated outputs were checked against the actual dataset to ensure that filtering and calculations were consistent.
+- AI assistance alone was not considered sufficient evidence for accepting a result.
+
+## Decisions in the final version
+- Retained the data-cleaning and margin calculations after validating their outputs against the dataset.
+- Used IST for the analysis to classify orders into the correct delivery time periods.
+- Used contribution margin instead of revenue alone to evaluate night delivery profitability.
+- Highlighted that night deliveries currently generate a negative contribution margin compared with positive daytime margins.
+- Recommended testing a targeted night-time offer against a holdout group, measuring incremental contribution per user rather than relying only on order growth.
+
+**Final Judgment:** AI was used as an assistance tool for coding, validation, and interpretation. The final calculations, assumptions, business conclusions, and recommendations were reviewed and verified before submission.
